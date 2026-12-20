@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449432045395",
+    "project_id": "analisiskeuangan",
+    "storage_bucket": "analisiskeuangan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449432045395:android:a712bb452e53497ae783a6",
+        "android_client_info": {
+          "package_name": "com.example.efinance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAycnbQ0GbTMu3uI6OnxYZuyqfauhfOyAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
